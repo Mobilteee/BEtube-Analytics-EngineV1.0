@@ -1,0 +1,8 @@
+streamlit>=1.40.0
+yt-dlp
+youtube-transcript-api
+plotly
+pandas
+wordcloud
+matplotlib
+requests

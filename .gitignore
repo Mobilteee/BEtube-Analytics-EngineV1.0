@@ -1,0 +1,11 @@
+cookies.txt
+temp_user_cookies.txt
+temp_*.txt
+__pycache__/
+*.pyc
+.vscode/
+# 忽略本地密钥与环境变量文件（防止 DeepSeek / Dify API Key 泄露）
+.streamlit/secrets.toml
+.env
+.env.*
+*.key
